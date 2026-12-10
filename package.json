@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@pnpm/eslint-config": "^1100.0.2",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/semver": "^7.8.0",
     "esbuild": "^0.28.2",
     "eslint": "^10.14.0",
