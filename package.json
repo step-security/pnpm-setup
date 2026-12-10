@@ -19,7 +19,7 @@
     "axios": "^1.22.0"
   },
   "devDependencies": {
-    "@pnpm/eslint-config": "^1100.0.2",
+    "@pnpm/eslint-config": "^1100.0.3",
     "@types/node": "^26.6.6",
     "@types/semver": "^7.8.0",
     "esbuild": "^0.28.2",
