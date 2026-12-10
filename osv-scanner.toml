@@ -1,0 +1,7 @@
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+reason = "Not reachable. It concerns minimatch.escape(), which nothing here calls; @actions/glob uses its own globEscape and only calls hashFiles() on the lockfile glob."
+
+[[IgnoredVulns]]
+id = "GHSA-g3hv-75wg-m249"
+reason = "Not reachable. It needs optimizationLevel >= 2 and an attacker-controlled pattern; @actions/glob leaves the default level and the pattern is the workflow author's own cache-dependency-path."
